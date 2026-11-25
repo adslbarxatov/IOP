@@ -7,7 +7,7 @@ on:
     branches: [ main ]
     paths: .release/Release.md
 
-# Содержит одно задание build с названием Project release с несколькими шагами
+# Содержит одно задание build с названием Project release с несколькими шагами 
 jobs:
   build:
     name: Project release
